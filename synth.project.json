@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "notamacropus-rufogriseus",
+  "domain": "biosphere",
+  "work_packet": "TW-23",
+  "entity_iri": "https://ecopunk.org/entity/taxa/notamacropus-rufogriseus",
+  "entry_source": "source/notamacropus-rufogriseus.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
