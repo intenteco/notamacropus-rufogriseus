@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 305856,
-    "path": "\\\\?\\C:\\github\\eco-intent\\notamacropus-rufogriseus\\dist\\notamacropus-rufogriseus.10d",
+    "path": "\\/?/<workspace>/eco-intent\\notamacropus-rufogriseus/dist\\notamacropus-rufogriseus.10d",
     "sha256": "87fb2e73d16791a83c5c734a93cf690125cef48de8f2f0e46bc8b2dac9a268e9"
   },
   "textures": {
