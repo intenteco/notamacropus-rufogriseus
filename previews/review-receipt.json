@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 2280000,
-    "path": "\\\\?\\C:\\github\\eco-intent\\notamacropus-rufogriseus\\dist\\notamacropus-rufogriseus-pbr.10d",
+    "path": "notamacropus-rufogriseus/dist/notamacropus-rufogriseus-pbr.10d",
     "sha256": "78603b5b27e0e1e657e998cd9413179e2da42b3a786cd25a820ac66fac8c02c8"
   },
   "textures": {
     "asset_key": "outputs/notamacropus-rufogriseus-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\notamacropus-rufogriseus\\dist\\notamacropus-rufogriseus.hmc",
+    "hmc_path": "notamacropus-rufogriseus/dist/notamacropus-rufogriseus.hmc",
     "hmc_sha256": "065e06cec66a760cd8260fbb9c248207e243b31147ee06d52c06cbdff9824279",
     "requested": 0,
     "resident": 0
